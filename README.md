@@ -12,7 +12,7 @@ A ferramenta permite inserir os elementos de uma matriz e obter automaticamente 
 
 - Cálculo de autovalores;
 - Cálculo e normalização de autovetores;
-- Verificação da relação \(Av=\lambda v\);
+- Verificação da relação (Av = λv);
 - Cálculo do traço e determinante da matriz;
 - Determinação do raio espectral;
 - Análise de estabilidade de sistemas dinâmicos;
