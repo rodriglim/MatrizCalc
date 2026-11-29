@@ -1,6 +1,6 @@
 # MatrizCalc — Calculadora de Autovalores e Autovetores
 
-Calculadora desenvolvida em Python como parte de um trabalho acadêmico da disciplina de matemática III, do curso de Ciências Econômicas da Universidade Estadual de Feira de Santana (UEFS).
+Calculadora desenvolvida em Python como parte de um trabalho acadêmico da disciplina de cálculo III, do curso de Ciências Econômicas da Universidade Estadual de Feira de Santana (UEFS).
 
 ## Sobre o projeto
 
