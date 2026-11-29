@@ -3,7 +3,7 @@ import streamlit as st
 import numpy as np
 
 
-# CONFIGURAÇÃO
+
 st.set_page_config(
     page_title="MatrizApp",
     page_icon="🟰",
@@ -12,7 +12,6 @@ st.set_page_config(
 )
 
 
-# IDENTIDADE VISUAL
 st.markdown("""
 <style>
     .stApp {
@@ -77,7 +76,7 @@ st.markdown("""
         margin-top: 5px;
     }
 
-    /* BOTÕES */
+
     .stButton > button,
     .stFormSubmitButton > button {
         background-color: #C74722 !important;
@@ -96,7 +95,7 @@ st.markdown("""
         border-color: #A93618 !important;
     }
 
-    /* CAMPOS DE ENTRADA */
+
     div[data-testid="stNumberInput"] input {
         background-color: #FFFFFF;
         color: #424B5B !important;
@@ -104,7 +103,7 @@ st.markdown("""
         border-radius: 9px;
     }
 
-    /* RÓTULOS DA MATRIZ */
+
     div[data-testid="stNumberInput"] label {
         color: #626B7E !important;
         font-weight: 700 !important;
@@ -116,7 +115,7 @@ st.markdown("""
         font-weight: 700 !important;
     }
 
-    /* MENSAGEM DE SUCESSO */
+
     .success-message {
         background: #FFF0E8;
         color: #A93618;
@@ -180,8 +179,6 @@ def formatar_complexo(numero):
 
     return f"{parte_real} {sinal} {parte_imaginaria}i"
 
-
-# CLASSE DE AUTOVETORES
 class Autovetores:
 
     def __init__(self, matriz):
@@ -236,16 +233,11 @@ class Autovetores:
         return bool(np.max(np.abs(residuo)) < 1e-8)
 
 
-# CABEÇALHO
 st.markdown(
     '<div class="main-title">MatrizApp</div>',
     unsafe_allow_html=True
 )
 
-st.markdown(
-    '<div class="subtitle">MATEMÁTICA APLICADA À ECONOMIA</div>',
-    unsafe_allow_html=True
-)
 
 st.markdown("""
 <p style="color:#626B7E; font-size:1rem;">
@@ -256,7 +248,7 @@ Calculadora de autovalores e autovetores de matrizes 2×2.
 st.markdown("---")
 
 
-# ENTRADA DA MATRIZ
+
 st.markdown(
     '<div class="section-title">Insira os elementos da matriz</div>',
     unsafe_allow_html=True
@@ -311,11 +303,8 @@ with st.container(border=True):
             use_container_width=True
         )
 
-
-# CÁLCULOS E RESULTADOS
 if calcular:
 
-    # VALIDAÇÃO DOS CAMPOS
     if any(valor is None for valor in [a, b, c, d]):
 
         st.warning(
@@ -335,14 +324,12 @@ if calcular:
         calculadora.calcular()
     )
 
-    # MENSAGEM DE SUCESSO
     st.markdown("""
     <div class="success-message">
         Cálculos Foram Realizados!
     </div>
     """, unsafe_allow_html=True)
 
-    # MATRIZ INFORMADA
     st.markdown(
         '<div class="section-title">Matriz informada</div>',
         unsafe_allow_html=True
@@ -355,7 +342,7 @@ if calcular:
         rf"\end{{pmatrix}}"
     )
 
-    # AUTOVALORES
+
     st.markdown(
         '<div class="section-title">Autovalores (λ)</div>',
         unsafe_allow_html=True
@@ -391,7 +378,7 @@ if calcular:
             unsafe_allow_html=True
         )
 
-    # AUTOVETORES
+   
     st.markdown(
         '<div class="section-title">Autovetores (v)</div>',
         unsafe_allow_html=True
@@ -415,7 +402,6 @@ if calcular:
 
         st.markdown("---")
 
-    # INFORMAÇÕES MATEMÁTICAS
     with st.expander("Ver informações matemáticas"):
 
         traco = np.trace(matriz)
@@ -456,7 +442,7 @@ if calcular:
         )
 
 
-# RODAPÉ
+
 st.markdown("""
 <div class="footer">
     <strong style="color:#C74722;">MatrizApp</strong><br>
