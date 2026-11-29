@@ -26,7 +26,7 @@ A ferramenta permite inserir os elementos de uma matriz e obter automaticamente 
 
 ## Desenvolvimento
 
-O projeto foi desenvolvido com participação dos integrantes do grupo e contou com auxílio de Inteligência Artificial em aspectos de front-end, estruturação da interface, formatação dos resultados e implementação de algumas rotinas matemáticas.
+O projeto foi desenvolvido com participação dos integrantes do grupo e contou com auxílio de Inteligência Artificial em aspectos de estruturação da interface e implementação de algumas rotinas matemáticas.
 
 ## Como executar
 
