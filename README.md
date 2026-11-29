@@ -1,10 +1,10 @@
-# MatrizApp — Calculadora de Autovalores e Autovetores
+# MatrizCalc — Calculadora de Autovalores e Autovetores
 
-Aplicativo desenvolvido em Python como parte de um trabalho acadêmico da disciplina de Cálculo III, do curso de Ciências Econômicas da Universidade Estadual de Feira de Santana (UEFS).
+Calculadora desenvolvida em Python como parte de um trabalho acadêmico da disciplina de matemática III, do curso de Ciências Econômicas da Universidade Estadual de Feira de Santana (UEFS).
 
 ## Sobre o projeto
 
-O MatrizApp é uma aplicação desenvolvida para realizar cálculos matemáticos envolvendo matrizes quadradas de ordem 2×2, com foco no estudo de autovalores e autovetores.
+O MatrizCalc é uma aplicação desenvolvida para realizar cálculos matemáticos envolvendo matrizes quadradas de ordem 2×2, com foco no estudo de autovalores e autovetores.
 
 A ferramenta permite inserir os elementos de uma matriz e obter automaticamente seus principais resultados e propriedades.
 
@@ -48,4 +48,4 @@ O estudo de autovalores e autovetores possui aplicações em sistemas dinâmicos
 
 ---
 
-**MatrizApp — Autovalores & Autovetores**
+**MatrizCalc — Autovalores & Autovetores**
