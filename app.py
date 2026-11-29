@@ -5,7 +5,7 @@ import numpy as np
 
 
 st.set_page_config(
-    page_title="MatrizApp",
+    page_title="MatrizCalc",
     page_icon="🟰",
     layout="centered",
     initial_sidebar_state="collapsed"
@@ -234,7 +234,7 @@ class Autovetores:
 
 
 st.markdown(
-    '<div class="main-title">MatrizApp</div>',
+    '<div class="main-title">MatrizCalc</div>',
     unsafe_allow_html=True
 )
 
@@ -445,7 +445,7 @@ if calcular:
 
 st.markdown("""
 <div class="footer">
-    <strong style="color:#C74722;">MatrizApp</strong><br>
+    <strong style="color:#C74722;">MatrizCalc</strong><br>
     João • Mateus • Rodrigo<br>
     Desenvolvido em Python - 2026
 </div>
