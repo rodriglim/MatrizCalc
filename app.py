@@ -338,7 +338,7 @@ if calcular:
     # MENSAGEM DE SUCESSO
     st.markdown("""
     <div class="success-message">
-        ✓ Cálculos concluídos com sucesso!
+        Cálculos Foram Realizados!
     </div>
     """, unsafe_allow_html=True)
 
